@@ -27,6 +27,7 @@ El sitio es una sola página estática, sin compilación ni framework. Cada secc
 | Grupo | Sección | Ruta |
 | :-- | :-- | :-- |
 | Trabajos | 01 · YouTube2MD | [`/youtube2md`](https://eyver.my/youtube2md) |
+| Trabajos | 02 · MONAD | [`/monad`](https://eyver.my/monad) |
 | Perfil | 01 · Sobre mí | [`/about`](https://eyver.my/about) |
 | Perfil | 02 · Trayectoria | [`/experience`](https://eyver.my/experience) |
 | Perfil | 03 · Formación | [`/education`](https://eyver.my/education) |
@@ -45,6 +46,13 @@ El sitio es una sola página estática, sin compilación ni framework. Cada secc
 <p align="center">
   <img src="./assets/work/youtube2md/portada.webp" alt="YouTube2MD: popup claro y oscuro en iPhone" width="445">
   <img src="./assets/work/youtube2md/pantallas.webp" alt="YouTube2MD: popup claro, oscuro y ajustes" width="445">
+</p>
+
+**Trabajo 02: [MONAD](https://monad.lat).** App web instalable para entrenadores de fuerza y sus atletas: programación, competencias, nutrición y cobros del lado del entrenador; registro de series y comidas del lado del atleta, también sin conexión. La fila abre un recorrido de 20 segundos por la portada en vivo y dos capturas de la app. El código es privado.
+
+<p align="center">
+  <img src="./assets/work/monad/panel.webp" alt="MONAD: panel del entrenador" width="445">
+  <img src="./assets/work/monad/iphone.webp" alt="MONAD: semana de entrenamiento del atleta en iPhone" width="445">
 </p>
 
 ## Diseño

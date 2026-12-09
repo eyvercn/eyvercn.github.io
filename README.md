@@ -27,6 +27,7 @@ The site is one static page with no build step and no framework. Each section op
 | Group | Section | Route |
 | :-- | :-- | :-- |
 | Work | 01 · YouTube2MD | [`/youtube2md`](https://eyver.my/youtube2md) |
+| Work | 02 · MONAD | [`/monad`](https://eyver.my/monad) |
 | Profile | 01 · About me | [`/about`](https://eyver.my/about) |
 | Profile | 02 · Experience | [`/experience`](https://eyver.my/experience) |
 | Profile | 03 · Education | [`/education`](https://eyver.my/education) |
@@ -45,6 +46,13 @@ The site is one static page with no build step and no framework. Each section op
 <p align="center">
   <img src="./assets/work/youtube2md/portada.webp" alt="YouTube2MD: light and dark popup on iPhone" width="445">
   <img src="./assets/work/youtube2md/pantallas.webp" alt="YouTube2MD: light popup, dark popup and settings" width="445">
+</p>
+
+**Work 02: [MONAD](https://monad.lat).** An installable web app for strength coaches and their athletes: programming, competitions, nutrition and billing on the coach side, set and meal logging on the athlete side, offline included. The row opens a 20-second tour of the live home page and two app screenshots. The code is private.
+
+<p align="center">
+  <img src="./assets/work/monad/panel.webp" alt="MONAD: coach dashboard" width="445">
+  <img src="./assets/work/monad/iphone.webp" alt="MONAD: athlete training week on iPhone" width="445">
 </p>
 
 ## Design

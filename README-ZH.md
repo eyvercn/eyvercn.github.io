@@ -27,6 +27,7 @@
 | 分组 | 部分 | 路由 |
 | :-- | :-- | :-- |
 | 作品 | 01 · YouTube2MD | [`/youtube2md`](https://eyver.my/youtube2md) |
+| 作品 | 02 · MONAD | [`/monad`](https://eyver.my/monad) |
 | 个人资料 | 01 · 关于我 | [`/about`](https://eyver.my/about) |
 | 个人资料 | 02 · 经历 | [`/experience`](https://eyver.my/experience) |
 | 个人资料 | 03 · 教育 | [`/education`](https://eyver.my/education) |
@@ -45,6 +46,13 @@
 <p align="center">
   <img src="./assets/work/youtube2md/portada.webp" alt="YouTube2MD：iPhone 上的浅色和深色弹窗" width="445">
   <img src="./assets/work/youtube2md/pantallas.webp" alt="YouTube2MD：浅色弹窗、深色弹窗和设置" width="445">
+</p>
+
+**作品 02：[MONAD](https://monad.lat)。** 面向力量教练及其运动员的可安装网页应用：教练端负责训练编排、比赛、营养和收费，运动员端记录每组训练和每餐饮食，离线也能使用。这一行会展开线上首页的 20 秒导览视频和两张应用截图。代码为私有。
+
+<p align="center">
+  <img src="./assets/work/monad/panel.webp" alt="MONAD：教练仪表板" width="445">
+  <img src="./assets/work/monad/iphone.webp" alt="MONAD：iPhone 上的运动员训练周" width="445">
 </p>
 
 ## 设计
