@@ -28,6 +28,7 @@ The site is one static page with no build step and no framework. Each section op
 | :-- | :-- | :-- |
 | Work | 01 · YouTube2MD | [`/youtube2md`](https://eyver.my/youtube2md) |
 | Work | 02 · MONAD | [`/monad`](https://eyver.my/monad) |
+| Work | 03 · Argos | [`/argos`](https://eyver.my/argos) |
 | Profile | 01 · About me | [`/about`](https://eyver.my/about) |
 | Profile | 02 · Experience | [`/experience`](https://eyver.my/experience) |
 | Profile | 03 · Education | [`/education`](https://eyver.my/education) |
@@ -53,6 +54,13 @@ The site is one static page with no build step and no framework. Each section op
 <p align="center">
   <img src="./assets/work/monad/panel.webp" alt="MONAD: coach dashboard" width="445">
   <img src="./assets/work/monad/iphone.webp" alt="MONAD: athlete training week on iPhone" width="445">
+</p>
+
+**Work 03: [Argos](https://github.com/eyvercn/argos).** An open source Chrome extension: a side panel that downloads images, GIFs and videos from any page, starting with what is open on screen, and hands streamed video to a local yt-dlp engine. The row opens a 29-second product film and three images.
+
+<p align="center">
+  <img src="./assets/work/argos/portada.webp" alt="Argos: side panel next to Wikipedia and YouTube" width="445">
+  <img src="./assets/work/argos/pantallas.webp" alt="Argos: open photo, open video and animated GIFs" width="445">
 </p>
 
 ## Design

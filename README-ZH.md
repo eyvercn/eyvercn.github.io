@@ -28,6 +28,7 @@
 | :-- | :-- | :-- |
 | 作品 | 01 · YouTube2MD | [`/youtube2md`](https://eyver.my/youtube2md) |
 | 作品 | 02 · MONAD | [`/monad`](https://eyver.my/monad) |
+| 作品 | 03 · Argos | [`/argos`](https://eyver.my/argos) |
 | 个人资料 | 01 · 关于我 | [`/about`](https://eyver.my/about) |
 | 个人资料 | 02 · 经历 | [`/experience`](https://eyver.my/experience) |
 | 个人资料 | 03 · 教育 | [`/education`](https://eyver.my/education) |
@@ -53,6 +54,13 @@
 <p align="center">
   <img src="./assets/work/monad/panel.webp" alt="MONAD：教练仪表板" width="445">
   <img src="./assets/work/monad/iphone.webp" alt="MONAD：iPhone 上的运动员训练周" width="445">
+</p>
+
+**作品 03：[Argos](https://github.com/eyvercn/argos)。** 一个开源 Chrome 扩展：侧边栏会从任意网页下载图片、GIF 和视频，优先处理屏幕上正在打开的内容，并把流媒体视频交给本地 yt-dlp 引擎。这一行会展开 29 秒的产品短片和三张图片。
+
+<p align="center">
+  <img src="./assets/work/argos/portada.webp" alt="Argos：Wikipedia 和 YouTube 旁的侧边栏" width="445">
+  <img src="./assets/work/argos/pantallas.webp" alt="Argos：打开的照片、打开的视频和 GIF 动图" width="445">
 </p>
 
 ## 设计

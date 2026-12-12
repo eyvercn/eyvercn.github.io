@@ -28,6 +28,7 @@ El sitio es una sola página estática, sin compilación ni framework. Cada secc
 | :-- | :-- | :-- |
 | Trabajos | 01 · YouTube2MD | [`/youtube2md`](https://eyver.my/youtube2md) |
 | Trabajos | 02 · MONAD | [`/monad`](https://eyver.my/monad) |
+| Trabajos | 03 · Argos | [`/argos`](https://eyver.my/argos) |
 | Perfil | 01 · Sobre mí | [`/about`](https://eyver.my/about) |
 | Perfil | 02 · Trayectoria | [`/experience`](https://eyver.my/experience) |
 | Perfil | 03 · Formación | [`/education`](https://eyver.my/education) |
@@ -53,6 +54,13 @@ El sitio es una sola página estática, sin compilación ni framework. Cada secc
 <p align="center">
   <img src="./assets/work/monad/panel.webp" alt="MONAD: panel del entrenador" width="445">
   <img src="./assets/work/monad/iphone.webp" alt="MONAD: semana de entrenamiento del atleta en iPhone" width="445">
+</p>
+
+**Trabajo 03: [Argos](https://github.com/eyvercn/argos).** Extensión de Chrome de código abierto: un panel lateral que descarga imágenes, GIF y vídeos de cualquier web, empezando por lo que tienes abierto en pantalla, y pasa los vídeos en streaming a un motor local con yt-dlp. La fila abre un vídeo del producto de 29 segundos y tres imágenes.
+
+<p align="center">
+  <img src="./assets/work/argos/portada.webp" alt="Argos: panel lateral junto a Wikipedia y YouTube" width="445">
+  <img src="./assets/work/argos/pantallas.webp" alt="Argos: foto abierta, vídeo abierto y GIF animados" width="445">
 </p>
 
 ## Diseño
