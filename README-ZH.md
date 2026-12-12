@@ -29,6 +29,7 @@
 | 作品 | 01 · YouTube2MD | [`/youtube2md`](https://eyver.my/youtube2md) |
 | 作品 | 02 · MONAD | [`/monad`](https://eyver.my/monad) |
 | 作品 | 03 · Argos | [`/argos`](https://eyver.my/argos) |
+| 作品 | 04 · Jano | [`/jano`](https://eyver.my/jano) |
 | 个人资料 | 01 · 关于我 | [`/about`](https://eyver.my/about) |
 | 个人资料 | 02 · 经历 | [`/experience`](https://eyver.my/experience) |
 | 个人资料 | 03 · 教育 | [`/education`](https://eyver.my/education) |
@@ -61,6 +62,13 @@
 <p align="center">
   <img src="./assets/work/argos/portada.webp" alt="Argos：Wikipedia 和 YouTube 旁的侧边栏" width="445">
   <img src="./assets/work/argos/pantallas.webp" alt="Argos：打开的照片、打开的视频和 GIF 动图" width="445">
+</p>
+
+**作品 04：[Jano](https://janohq.web.app)。** 健身房闸机的人脸门禁：带摄像头的电脑识别每位会员，拒绝照片和屏幕，仅在会籍已付费时放行，网页后台管理会员、付款、套餐和门店。生物特征数据不会离开这台电脑。这一行会展开 44 秒的产品视频和两张图片。代码为私有。
+
+<p align="center">
+  <img src="./assets/work/jano/portada.webp" alt="Jano：标志、口号和前台仪表板" width="445">
+  <img src="./assets/work/jano/pantallas.webp" alt="Jano：档案选择、首页、会员和付款" width="445">
 </p>
 
 ## 设计

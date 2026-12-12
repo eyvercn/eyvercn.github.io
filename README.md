@@ -29,6 +29,7 @@ The site is one static page with no build step and no framework. Each section op
 | Work | 01 · YouTube2MD | [`/youtube2md`](https://eyver.my/youtube2md) |
 | Work | 02 · MONAD | [`/monad`](https://eyver.my/monad) |
 | Work | 03 · Argos | [`/argos`](https://eyver.my/argos) |
+| Work | 04 · Jano | [`/jano`](https://eyver.my/jano) |
 | Profile | 01 · About me | [`/about`](https://eyver.my/about) |
 | Profile | 02 · Experience | [`/experience`](https://eyver.my/experience) |
 | Profile | 03 · Education | [`/education`](https://eyver.my/education) |
@@ -61,6 +62,13 @@ The site is one static page with no build step and no framework. Each section op
 <p align="center">
   <img src="./assets/work/argos/portada.webp" alt="Argos: side panel next to Wikipedia and YouTube" width="445">
   <img src="./assets/work/argos/pantallas.webp" alt="Argos: open photo, open video and animated GIFs" width="445">
+</p>
+
+**Work 04: [Jano](https://janohq.web.app).** Face access control for a gym turnstile: a PC with a webcam recognizes each member, rejects photos and screens, and opens only when their plan is paid, while a web dashboard manages members, payments, plans and locations. Biometrics never leave the PC. The row opens a 44-second product film and two images. The code is private.
+
+<p align="center">
+  <img src="./assets/work/jano/portada.webp" alt="Jano: logo, tagline and front-desk dashboard" width="445">
+  <img src="./assets/work/jano/pantallas.webp" alt="Jano: profiles, home, members and payments" width="445">
 </p>
 
 ## Design

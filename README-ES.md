@@ -29,6 +29,7 @@ El sitio es una sola página estática, sin compilación ni framework. Cada secc
 | Trabajos | 01 · YouTube2MD | [`/youtube2md`](https://eyver.my/youtube2md) |
 | Trabajos | 02 · MONAD | [`/monad`](https://eyver.my/monad) |
 | Trabajos | 03 · Argos | [`/argos`](https://eyver.my/argos) |
+| Trabajos | 04 · Jano | [`/jano`](https://eyver.my/jano) |
 | Perfil | 01 · Sobre mí | [`/about`](https://eyver.my/about) |
 | Perfil | 02 · Trayectoria | [`/experience`](https://eyver.my/experience) |
 | Perfil | 03 · Formación | [`/education`](https://eyver.my/education) |
@@ -61,6 +62,13 @@ El sitio es una sola página estática, sin compilación ni framework. Cada secc
 <p align="center">
   <img src="./assets/work/argos/portada.webp" alt="Argos: panel lateral junto a Wikipedia y YouTube" width="445">
   <img src="./assets/work/argos/pantallas.webp" alt="Argos: foto abierta, vídeo abierto y GIF animados" width="445">
+</p>
+
+**Trabajo 04: [Jano](https://janohq.web.app).** Control de acceso facial para el torniquete de un gimnasio: un PC con webcam reconoce a cada socio, descarta fotos y pantallas y abre solo si su plan está pagado, y un panel web gestiona socios, pagos, planes y sedes. La biometría nunca sale del PC. La fila abre un vídeo del producto de 44 segundos y dos imágenes. El código es privado.
+
+<p align="center">
+  <img src="./assets/work/jano/portada.webp" alt="Jano: logo, lema y panel de recepción" width="445">
+  <img src="./assets/work/jano/pantallas.webp" alt="Jano: perfiles, inicio, socios y pagos" width="445">
 </p>
 
 ## Diseño
